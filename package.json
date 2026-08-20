@@ -1,20 +1,29 @@
 {
-  "name": "english-web-workbuddy",
-  "version": "1.0.0",
-  "description": "English learning web product that calls agent-service-workbuddy via internal API",
+  "name": "frontend",
   "private": true,
-  "main": "server.js",
+  "version": "0.0.0",
+  "type": "module",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node --watch server.js",
-    "dev:frontend": "npm run dev --prefix frontend",
-    "build:frontend": "npm run build --prefix frontend",
-    "build": "npm run build:frontend",
-    "test": "node --test test/**/*.test.js",
-    "check": "node --check server.js && node --check backend/config.js && node --check backend/auth.js && node --check backend/store.js && node --check backend/word-bank.js && node --check backend/bank-service.js && node --check backend/learning-service.js && node --check backend/agent-client.js && node --test test/**/*.test.js"
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
   },
-  "engines": {
-    "node": ">=20"
+  "dependencies": {
+    "lucide-react": "^1.31.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "react-router-dom": "^7.18.2"
   },
-  "license": "UNLICENSED"
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/node": "^24.13.3",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.4",
+    "oxlint": "^1.75.0",
+    "tailwindcss": "^4.3.3",
+    "typescript": "~6.0.2",
+    "vite": "^8.2.0"
+  }
 }
