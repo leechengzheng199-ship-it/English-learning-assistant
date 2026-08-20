@@ -1,0 +1,11 @@
+{
+  "id": "ebbinghaus-review-planner",
+  "name": "Ebbinghaus Review Planner",
+  "description": "Deterministic spaced-repetition planner: plan, submit, stats, wrong.",
+  "version": "1.0.0",
+  "kind": "deterministic",
+  "entry": "SKILL.md",
+  "runtime": "runtime/core.js",
+  "contract": "contract.json",
+  "actions": ["plan", "submit", "stats", "wrong"]
+}

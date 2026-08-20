@@ -1,0 +1,9 @@
+{
+  "id": "english-tutor",
+  "name": "English Tutor",
+  "description": "Prompt skill for vocabulary explanation, translation, correction, grammar tips and practice suggestions.",
+  "version": "1.0.0",
+  "kind": "prompt",
+  "entry": "SKILL.md",
+  "actions": []
+}

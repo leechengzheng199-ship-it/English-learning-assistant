@@ -1,0 +1,87 @@
+{
+  "id": "ebbinghaus-review-planner",
+  "actions": {
+    "plan": {
+      "input": {
+        "today": "YYYY-MM-DD",
+        "daily_limit": "number (default 10)",
+        "word_bank": [{ "id": "string", "word": "string" }],
+        "learning_record": {
+          "words": {
+            "<wordId>": {
+              "wordId": "string",
+              "word": "string",
+              "stage": "0-7",
+              "nextReviewDate": "YYYY-MM-DD|null",
+              "lastResult": "correct|wrong|null",
+              "lastStudiedDate": "YYYY-MM-DD|null",
+              "correctCount": "number",
+              "wrongCount": "number",
+              "settledDate": "YYYY-MM-DD|null",
+              "advancedOnDate": "YYYY-MM-DD|null",
+              "wrongOnDate": "YYYY-MM-DD|null"
+            }
+          }
+        }
+      },
+      "output": {
+        "mode": "skill",
+        "action": "plan",
+        "session": {
+          "date": "YYYY-MM-DD",
+          "queue": ["wordId"],
+          "cursor": 0,
+          "requeueCount": {},
+          "pendingRequeue": [],
+          "answered": {},
+          "completed": false
+        },
+        "items": [{ "wordId": "string", "word": "string", "reason": "due|new" }]
+      }
+    },
+    "submit": {
+      "input": {
+        "today": "YYYY-MM-DD",
+        "wordId": "string",
+        "correct": "boolean",
+        "learning_record": "object",
+        "session": "object",
+        "word_bank": "array"
+      },
+      "output": {
+        "mode": "skill",
+        "action": "submit",
+        "correct": "boolean",
+        "learning_record": "object",
+        "session": "object",
+        "wordState": "object",
+        "nextWordId": "string|null"
+      }
+    },
+    "stats": {
+      "input": {
+        "today": "YYYY-MM-DD",
+        "learning_record": "object",
+        "word_bank": "array"
+      },
+      "output": {
+        "covered": "number",
+        "accuracy": "number|null",
+        "dueCount": "number",
+        "graduatedCount": "number",
+        "stageDistribution": {},
+        "hardWords": []
+      }
+    },
+    "wrong": {
+      "input": {
+        "today": "YYYY-MM-DD",
+        "learning_record": "object",
+        "limit": "number"
+      },
+      "output": {
+        "words": []
+      }
+    }
+  }
+}
