@@ -1,0 +1,19 @@
+{
+  "defaultBankId": "cet46",
+  "banks": [
+    {
+      "id": "cet46",
+      "name": "四六级",
+      "description": "大学英语四六级核心词汇，适合备考与日常巩固。",
+      "exam": "CET-4 / CET-6",
+      "seedFile": "cet46.json"
+    },
+    {
+      "id": "ielts",
+      "name": "雅思",
+      "description": "雅思常见学术与生活场景词汇，适合听力阅读与口语表达。",
+      "exam": "IELTS",
+      "seedFile": "ielts.json"
+    }
+  ]
+}

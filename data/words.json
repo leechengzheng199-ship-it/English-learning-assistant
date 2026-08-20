@@ -1,0 +1,22 @@
+[
+  {"id":"w_apple","word":"apple","phonetic":"/ˈæpl/","pos":"n.","meaning":"苹果","level":"A1","tag":"food","example_en":"I eat an apple every day.","example_zh":"我每天吃一个苹果。","quiz":{"en2zh":"苹果"}},
+  {"id":"w_book","word":"book","phonetic":"/bʊk/","pos":"n.","meaning":"书","level":"A1","tag":"study","example_en":"This book is interesting.","example_zh":"这本书很有趣。","quiz":{}},
+  {"id":"w_cat","word":"cat","phonetic":"/kæt/","pos":"n.","meaning":"猫","level":"A1","tag":"animal","example_en":"The cat is sleeping.","example_zh":"猫在睡觉。","quiz":{}},
+  {"id":"w_dog","word":"dog","phonetic":"/dɒɡ/","pos":"n.","meaning":"狗","level":"A1","tag":"animal","example_en":"My dog likes running.","example_zh":"我的狗喜欢跑步。","quiz":{}},
+  {"id":"w_water","word":"water","phonetic":"/ˈwɔːtə/","pos":"n.","meaning":"水","level":"A1","tag":"daily","example_en":"Please drink more water.","example_zh":"请多喝水。","quiz":{}},
+  {"id":"w_school","word":"school","phonetic":"/skuːl/","pos":"n.","meaning":"学校","level":"A1","tag":"study","example_en":"She walks to school.","example_zh":"她步行去学校。","quiz":{}},
+  {"id":"w_friend","word":"friend","phonetic":"/frend/","pos":"n.","meaning":"朋友","level":"A1","tag":"people","example_en":"He is my best friend.","example_zh":"他是我最好的朋友。","quiz":{}},
+  {"id":"w_happy","word":"happy","phonetic":"/ˈhæpi/","pos":"adj.","meaning":"快乐的","level":"A1","tag":"emotion","example_en":"I am happy today.","example_zh":"我今天很快乐。","quiz":{}},
+  {"id":"w_travel","word":"travel","phonetic":"/ˈtrævl/","pos":"v.","meaning":"旅行","level":"A2","tag":"life","example_en":"We travel every summer.","example_zh":"我们每年夏天旅行。","quiz":{}},
+  {"id":"w_market","word":"market","phonetic":"/ˈmɑːkɪt/","pos":"n.","meaning":"市场","level":"A2","tag":"city","example_en":"They buy fruit at the market.","example_zh":"他们在市场买水果。","quiz":{}},
+  {"id":"w_decide","word":"decide","phonetic":"/dɪˈsaɪd/","pos":"v.","meaning":"决定","level":"A2","tag":"verb","example_en":"I cannot decide yet.","example_zh":"我还不能决定。","quiz":{}},
+  {"id":"w_weather","word":"weather","phonetic":"/ˈweðə/","pos":"n.","meaning":"天气","level":"A2","tag":"nature","example_en":"The weather is warm.","example_zh":"天气很暖和。","quiz":{}},
+  {"id":"w_problem","word":"problem","phonetic":"/ˈprɒbləm/","pos":"n.","meaning":"问题","level":"A2","tag":"study","example_en":"This problem is difficult.","example_zh":"这个问题很难。","quiz":{}},
+  {"id":"w_improve","word":"improve","phonetic":"/ɪmˈpruːv/","pos":"v.","meaning":"提高；改善","level":"B1","tag":"study","example_en":"Practice can improve your English.","example_zh":"练习可以提高你的英语。","quiz":{}},
+  {"id":"w_culture","word":"culture","phonetic":"/ˈkʌltʃə/","pos":"n.","meaning":"文化","level":"B1","tag":"society","example_en":"Food is part of culture.","example_zh":"食物是文化的一部分。","quiz":{}},
+  {"id":"w_achieve","word":"achieve","phonetic":"/əˈtʃiːv/","pos":"v.","meaning":"实现；达到","level":"B1","tag":"verb","example_en":"You can achieve your goals.","example_zh":"你可以实现你的目标。","quiz":{}},
+  {"id":"w_environment","word":"environment","phonetic":"/ɪnˈvaɪrənmənt/","pos":"n.","meaning":"环境","level":"B1","tag":"nature","example_en":"We should protect the environment.","example_zh":"我们应该保护环境。","quiz":{}},
+  {"id":"w_confident","word":"confident","phonetic":"/ˈkɒnfɪdənt/","pos":"adj.","meaning":"自信的","level":"B1","tag":"emotion","example_en":"She feels confident in class.","example_zh":"她在课堂上感到自信。","quiz":{}},
+  {"id":"w_challenge","word":"challenge","phonetic":"/ˈtʃælɪndʒ/","pos":"n.","meaning":"挑战","level":"B1","tag":"study","example_en":"Learning English is a challenge.","example_zh":"学英语是一个挑战。","quiz":{}},
+  {"id":"w_opportunity","word":"opportunity","phonetic":"/ˌɒpəˈtjuːnəti/","pos":"n.","meaning":"机会","level":"B1","tag":"life","example_en":"This is a great opportunity.","example_zh":"这是一个很好的机会。","quiz":{}}
+]

@@ -1,0 +1,20 @@
+{
+  "name": "english-web-workbuddy",
+  "version": "1.0.0",
+  "description": "English learning web product that calls agent-service-workbuddy via internal API",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build:frontend": "npm run build --prefix frontend",
+    "build": "npm run build:frontend",
+    "test": "node --test test/**/*.test.js",
+    "check": "node --check server.js && node --check backend/config.js && node --check backend/auth.js && node --check backend/store.js && node --check backend/word-bank.js && node --check backend/bank-service.js && node --check backend/learning-service.js && node --check backend/agent-client.js && node --test test/**/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "UNLICENSED"
+}

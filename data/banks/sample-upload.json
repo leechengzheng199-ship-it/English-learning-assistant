@@ -1,0 +1,20 @@
+[
+  {
+    "word": "sample",
+    "phonetic": "/ˈsɑːmpl/",
+    "pos": "n.",
+    "meaning": "样本；例子",
+    "level": "CET4",
+    "example_en": "This is a sample sentence.",
+    "example_zh": "这是一个例句。"
+  },
+  {
+    "word": "upload",
+    "phonetic": "/ˌʌpˈləʊd/",
+    "pos": "v.",
+    "meaning": "上传",
+    "level": "CET4",
+    "example_en": "Please upload your word list.",
+    "example_zh": "请上传你的词表。"
+  }
+]
